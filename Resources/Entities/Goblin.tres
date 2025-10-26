@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Monster" load_steps=3 format=3 uid="uid://be5107wdeuuog"]
+
+[ext_resource type="Script" uid="uid://5386ln4njisr" path="res://Resources/Entities/Monster.gd" id="1_0ga6s"]
+[ext_resource type="Texture2D" uid="uid://bp7vwhd6j8qd1" path="res://Assets/GoblinSprite.png" id="2_sbwn0"]
+
+[resource]
+script = ExtResource("1_0ga6s")
+texture = ExtResource("2_sbwn0")
+name = "Goblin"
+health = 10
+metadata/_custom_type_script = "uid://5386ln4njisr"

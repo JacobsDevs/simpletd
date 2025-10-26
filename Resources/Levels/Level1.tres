@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="Level" load_steps=3 format=3 uid="uid://b51yofsihl1ga"]
+
+[ext_resource type="Script" uid="uid://krxeeqjfghlf" path="res://Resources/Scenes/Tile.gd" id="1_bnyeg"]
+[ext_resource type="Script" uid="uid://bra161byk5h25" path="res://Resources/Scenes/Level.gd" id="2_21yub"]
+
+[resource]
+script = ExtResource("2_21yub")
